@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلام</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            background: linear-gradient(135deg, #1c1e26, #3a2d1c);
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+        h1 {
+            font-size: 90px;
+            color: #ffd93d;
+            text-shadow: 0 0 40px rgba(255, 217, 61, 0.5);
+        }
+        .emoji { font-size: 70px; margin-bottom: 20px; }
+        .visits { margin-top: 30px; color: #6ee7a0; font-size: 16px; }
+        a.back {
+            margin-top: 20px;
+            color: #9aa5b1;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        a.back:hover { color: #ffd93d; }
+    </style>
+</head>
+<body>
+    <span class="emoji">👋</span>
+    <h1>سلام</h1>
+    <p class="visits">این کلیک هم در دیتابیس ثبت شد — {{ total_visits }} بازدید</p>
+    <a class="back" href="{% url 'index' %}">← بازگشت به banana</a>
+</body>
+</html>

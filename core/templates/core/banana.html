@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موز</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1c1e26, #2d3a2d);
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+        .card {
+            text-align: center;
+            padding: 60px 80px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 24px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+        }
+        .emoji { font-size: 80px; display: block; margin-bottom: 20px; }
+        a.banana {
+            font-size: 60px;
+            font-weight: 700;
+            color: #ffd93d;
+            text-decoration: none;
+            letter-spacing: 2px;
+            transition: transform 0.2s, text-shadow 0.2s;
+            display: inline-block;
+        }
+        a.banana:hover {
+            transform: scale(1.15);
+            text-shadow: 0 0 30px rgba(255, 217, 61, 0.6);
+        }
+        .hint { margin-top: 24px; color: #9aa5b1; font-size: 16px; }
+        .visits { margin-top: 12px; color: #6ee7a0; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <span class="emoji">🍌</span>
+        <a class="banana" href="{% url 'hello' %}">banana</a>
+        <p class="hint">برای سلام روی اسم کلیک کن</p>
+        <p class="visits">{{ total_visits }} بازدید ثبت شده در دیتابیس</p>
+    </div>
+</body>
+</html>
